@@ -14,6 +14,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.4.2 | [`v1.4.2`](https://github.com/chainguard-actions/mpi4py-setup-mpi/tree/v1.4.2) | [`dbbb80b`](https://github.com/mpi4py/setup-mpi/commit/dbbb80b116bea57fc1788daf7dbbf7ab3df3a0f1) | [`HARDENING.md`](https://github.com/chainguard-actions/mpi4py-setup-mpi/blob/v1.4.2/HARDENING.md) |
 | v1.4.3 | [`v1.4.3`](https://github.com/chainguard-actions/mpi4py-setup-mpi/tree/v1.4.3) | [`f200dce`](https://github.com/mpi4py/setup-mpi/commit/f200dce75b64188be849b46657dcf86c721937b2) | [`HARDENING.md`](https://github.com/chainguard-actions/mpi4py-setup-mpi/blob/v1.4.3/HARDENING.md) |
 | v1.4.4 | [`v1.4.4`](https://github.com/chainguard-actions/mpi4py-setup-mpi/tree/v1.4.4) | [`3417e34`](https://github.com/mpi4py/setup-mpi/commit/3417e34f1394a16723d7913c236642c24e95fd5a) | [`HARDENING.md`](https://github.com/chainguard-actions/mpi4py-setup-mpi/blob/v1.4.4/HARDENING.md) |
+| v1.4.5 | [`v1.4.5`](https://github.com/chainguard-actions/mpi4py-setup-mpi/tree/v1.4.5) | [`231cbb2`](https://github.com/mpi4py/setup-mpi/commit/231cbb22b6143150c89040e33af4e08f12ee5481) | [`HARDENING.md`](https://github.com/chainguard-actions/mpi4py-setup-mpi/blob/v1.4.5/HARDENING.md) |
 
 ## Privacy
 
